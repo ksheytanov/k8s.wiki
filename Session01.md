@@ -16,7 +16,26 @@ minikube config set driver docker
 
 > Taken from the [official docker driver docs.](https://minikube.sigs.k8s.io/docs/drivers/docker/)
 
+List minikube addons:
+```
+minikube addons list
+```
 
+Enable the kubernetes dashboard addon:
+```
+minikube addons enable dashboard
+```
+
+Enable metrics server addon:
+```
+minikube addons enable metrics-server
+```
+
+Open local minikube dashboard by running:
+```
+minikube dashboard
+```
+Look around in the Dashboard. Navigate to the kube-system namespace to view the system pods running kubernetes services.
 
 # Lab 2.1 - Run your first workload
 
