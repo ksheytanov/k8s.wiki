@@ -53,7 +53,8 @@ Cd into Session01 folder. View the pod definition manigest with a missing field:
 ```
 cat simple-pod_missing_data.yaml
 ```
-Notice the commented lines (Starting with a #) symbol.
+**Notice the commented lines (Starting with a #) symbol.**
+ 
 
 ***
 
@@ -100,8 +101,13 @@ kubectl run nginx --image=nginx:1.14.2 --port=80
 ```
 NOTE: Take a look at the dashboard
 
-By passing a manifest file to the delete command:
+Edit the pod definition live (change image tag to latest):
+```
+kubectl edit pod nginx
+```
+Observe the POD events
+
+Delete the POD by passing a manifest file to the delete command:
 ```
 kubectl delete -f simple-pod.yaml
 ```
-
