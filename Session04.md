@@ -15,7 +15,7 @@ Review the manifest *simple-pod-emptyDirVolume.yaml*
  
  Run the below command to execute a shell into a running pod:
  ```
- kubectl exec -it alpine -- /bin/sh
+ kubectl exec -it lab41 -- /bin/sh
  ```
 
  SYNTAX: ``kubectl exec -it <pod_name> (-c <container_name>) -- <command>``
