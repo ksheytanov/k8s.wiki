@@ -70,7 +70,7 @@ kubectl port-forward deployment/mysite2 3333:80
 ```
 or
 ```
-kubectl port-forward deployment/mysite2 3333:80
+kubectl port-forward service/mysite2 3333:80
 ```
 # LAB 3.3 Headless service
 
