@@ -6,7 +6,7 @@ Review the manifest *simple-pod-emptyDirVolume.yaml*
 
  And apply it:
  ```
- kubectl apply -f simple-pod-emptyDirVolume.yaml 
+ kubectl apply -f lab41-simple-pod-emptyDirVolume.yaml
  ```
 
 ***TASK:*** Review kubectl cp syntax and usage.
